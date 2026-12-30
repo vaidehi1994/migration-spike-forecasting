@@ -1,0 +1,5 @@
+rule,threshold,period,alerts,true_spikes,hits,precision,recall
+fixed,0.9,validation,54,94,53,0.981,0.564
+fixed,0.9,test,51,90,38,0.745,0.422
+chosen on 2021,0.189,validation,148,94,74,0.5,0.787
+chosen on 2021,0.189,test,353,90,73,0.207,0.811

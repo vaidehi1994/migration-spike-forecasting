@@ -1,0 +1,7 @@
+horizon,spike_definition,n_test,spikes,auroc,avg_precision,precision_tau90,recall_tau90,flag_only_precision,flag_only_recall,brier,brier_base_rates
+1,current,4140,91,1.0,0.994,0.978,1.0,0.978,1.0,0.511,0.656
+1,target,4140,90,0.936,0.652,0.755,0.444,0.161,0.167,0.525,0.655
+3,current,3780,26,0.995,0.542,0.533,0.308,0.292,1.0,0.507,0.636
+3,target,3780,86,0.598,0.028,,0.0,0.0,0.0,0.575,0.646
+6,current,3240,5,0.799,0.099,0.0,0.0,0.062,1.0,0.523,0.64
+6,target,3240,69,0.535,0.022,,0.0,0.0,0.0,0.578,0.654
